@@ -91,7 +91,10 @@ const Footer = () => {
               </li>
               <li className="flex items-start gap-2 text-muted-foreground">
                 <MapPin className="w-4 h-4 text-primary mt-1" />
-                <span>Santacruz(E), Mumbai 400055</span>
+                <span>
+                  G46, Om Heera Panna Mall, Near Oshiwara Metro Station,
+                  Jogeshwari (W), Mumbai - 400102
+                </span>
               </li>
             </ul>
           </div>

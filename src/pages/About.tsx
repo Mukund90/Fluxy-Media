@@ -183,7 +183,8 @@ const About = () => {
 
               <h3 className="text-2xl font-bold mb-2">Fluxy Media</h3>
               <p className="text-muted-foreground mb-4">
-                Santacruz(E), Mumbai 400055
+                G46, Om Heera Panna Mall, Near Oshiwara Metro Station,
+                Jogeshwari (W), Mumbai - 400102
               </p>
               <p className="text-sm text-muted-foreground">
                 business@fluxymedia.com

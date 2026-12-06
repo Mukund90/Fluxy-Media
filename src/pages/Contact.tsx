@@ -32,7 +32,8 @@ const contactInfo = [
   {
     icon: MapPin,
     title: "Location",
-    value: "Santacruz(E), Mumbai 400055",
+    value:
+      "G46, Om Heera Panna Mall, Near Oshiwara Metro Station,Jogeshwari (W), Mumbai - 400102",
     href: null,
     description: "Our office location",
   },
@@ -98,7 +99,7 @@ const Contact = () => {
   };
 
   const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>
+    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
   ) => {
     setFormData((prev) => ({
       ...prev,
